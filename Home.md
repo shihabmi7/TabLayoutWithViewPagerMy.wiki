@@ -1,4 +1,4 @@
-Welcome to the TabLayoutWithViewPagerMy wiki!
+# TabLayout With ViewPager wiki!
 
 This project is a sample about how to add tabs in toolbar with material design. 
 
