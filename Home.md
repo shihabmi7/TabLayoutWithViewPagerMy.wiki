@@ -1,6 +1,6 @@
 # TabLayout With ViewPager wiki!
 
-This project is a sample about how to add tabs in toolbar with material design. 
+This project is a sample about how to add tabs in toolbar with material design. Currently it's only two tab . You can add more as you need. :) 
 
 The picture looks like:
 
